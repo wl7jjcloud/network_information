@@ -1,0 +1,4 @@
+network,country_iso_code,country_name,subdivision_iso_code,subdivision_name,city_name,postal_code,latitude,longitude,accuracy_radius
+2a06:9801:720::/44,US,United States,NM,New Mexico,Artesia,88210,32.8423,-104.4034,10
+2a06:9801:2bf::/48,US,United States,NM,New Mexico,Artesia,88210,32.8423,-104.4034,10
+2a06:9801:721:3::/64,MX,Mexico,HID,Hidalgo,Pachuca de Soto,,20.1011,-98.7591,10
